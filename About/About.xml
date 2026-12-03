@@ -33,6 +33,8 @@ Hover the marker to see the quest name and status. Only books that grant a quest
 
 Does not alter save structure or gameplay logic; disabling the mod restores the vanilla display.
 
+Source repository: https://github.com/micvchan/rimworld-map-quest-marker
+
 ---
 
 中文说明：
@@ -45,5 +47,7 @@ Does not alter save structure or gameplay logic; disabling the mod restores the 
 - 还没揭示出任务的新书不加标记
 
 鼠标悬停在标记上可看到对应任务名与状态。只对读完会给出任务的地图书生效，普通小说、教材、蓝图等书籍不受影响。不改动存档结构与玩法逻辑；停用本模组即恢复原版显示。
+
+开源仓库：https://github.com/micvchan/rimworld-map-quest-marker
   </description>
 </ModMetaData>
