@@ -1,0 +1,12 @@
+title: Map Quest Marker
+description: Tag Odyssey Map quest books by quest status in trade and load-out lists.
+theme: jekyll-theme-cayman
+show_downloads: true
+lang: en
+
+# No analytics, no tracking, no external widgets.
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false

@@ -1,0 +1,86 @@
+name: Bug report
+description: A marker or tooltip shows the wrong state, fails to appear, or throws an error
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Before filing: check the [FAQ](https://github.com/micvchan/rimworld-map-quest-marker/blob/main/docs/faq.md)
+        and [troubleshooting](https://github.com/micvchan/rimworld-map-quest-marker/blob/main/docs/troubleshooting.md).
+        Books that do not grant a quest, and books whose location is not revealed, are intentionally unmarked.
+
+  - type: input
+    id: version
+    attributes:
+      label: RimWorld version
+      description: e.g. `1.7.5028 rev48`
+      placeholder: 1.7.5028 rev48
+    validations:
+      required: true
+
+  - type: dropdown
+    id: harmony
+    attributes:
+      label: Is Harmony enabled?
+      options:
+        - Yes
+        - No
+        - Not sure
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where did you see it?
+      options:
+        - Trade window
+        - Caravan / transport-pod load-out list
+        - Both
+        - Somewhere else
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What actually happened
+      description: The label / color shown, or the missing marker. Include a screenshot if helpful.
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: Other active mods
+      description: Trimmed list of relevant mods. Redact personal paths and save names.
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: Relevant log lines
+      description: Any `[Map Quest Marker]` warning or exception. Do not trim the stack.
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues for the same report
+          required: true
+        - label: I removed personal paths, save names and mod lists I do not want public
+          required: true

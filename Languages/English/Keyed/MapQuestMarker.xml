@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MAPQM_Status_Undiscovered>Undiscovered</MAPQM_Status_Undiscovered>
+  <MAPQM_Status_Revealed>Revealed</MAPQM_Status_Revealed>
+  <MAPQM_Status_Ongoing>Ongoing</MAPQM_Status_Ongoing>
+  <MAPQM_Status_Success>Completed</MAPQM_Status_Success>
+  <MAPQM_Status_Invalid>Invalid</MAPQM_Status_Invalid>
+
+  <MAPQM_Tip_Undiscovered>Quest location not revealed yet</MAPQM_Tip_Undiscovered>
+  <MAPQM_Tip_Success>Quest completed</MAPQM_Tip_Success>
+  <MAPQM_Tip_Failed>Quest failed</MAPQM_Tip_Failed>
+  <MAPQM_Tip_Expired>Offer expired</MAPQM_Tip_Expired>
+  <MAPQM_Tip_Invalid>Quest invalidated</MAPQM_Tip_Invalid>
+  <MAPQM_Tip_Unknown>Outcome unknown</MAPQM_Tip_Unknown>
+  <MAPQM_Tip_Ongoing>Quest in progress</MAPQM_Tip_Ongoing>
+  <MAPQM_Tip_Revealed>Quest revealed, ready to accept</MAPQM_Tip_Revealed>
+
+</LanguageData>

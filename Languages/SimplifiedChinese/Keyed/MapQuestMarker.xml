@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MAPQM_Status_Undiscovered>未揭示</MAPQM_Status_Undiscovered>
+  <MAPQM_Status_Revealed>已揭示</MAPQM_Status_Revealed>
+  <MAPQM_Status_Ongoing>进行中</MAPQM_Status_Ongoing>
+  <MAPQM_Status_Success>已完成</MAPQM_Status_Success>
+  <MAPQM_Status_Invalid>已失效</MAPQM_Status_Invalid>
+
+  <MAPQM_Tip_Undiscovered>尚未揭示任务地点</MAPQM_Tip_Undiscovered>
+  <MAPQM_Tip_Success>任务已完成</MAPQM_Tip_Success>
+  <MAPQM_Tip_Failed>任务失败</MAPQM_Tip_Failed>
+  <MAPQM_Tip_Expired>任务已过期</MAPQM_Tip_Expired>
+  <MAPQM_Tip_Invalid>任务已作废</MAPQM_Tip_Invalid>
+  <MAPQM_Tip_Unknown>任务结果不明</MAPQM_Tip_Unknown>
+  <MAPQM_Tip_Ongoing>任务进行中</MAPQM_Tip_Ongoing>
+  <MAPQM_Tip_Revealed>任务已揭示，待接取</MAPQM_Tip_Revealed>
+
+</LanguageData>

@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+*.user
+.vs/
+*.pdb
+
+# Compiled mod DLLs are produced locally / by release; never committed.
+Assemblies/*.dll
+[0-9].[0-9]/Assemblies/*.dll
+*.dll
+*.rimunity
+
+# Local state, caches and saves (machine-specific)
+_State/
+*.log
+*.rws
+*.zip
+Player.log
+
+# OS / editor noise
+Thumbs.db
+.DS_Store

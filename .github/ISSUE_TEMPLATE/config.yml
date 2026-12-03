@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: FAQ and known limits
+    url: https://github.com/micvchan/rimworld-map-quest-marker/blob/main/docs/faq.md
+    about: Read this before reporting a missing marker — many cases are by design.
+  - name: Troubleshooting
+    url: https://github.com/micvchan/rimworld-map-quest-marker/blob/main/docs/troubleshooting.md
+    about: Steps to check when the marker or tooltip does not show up.

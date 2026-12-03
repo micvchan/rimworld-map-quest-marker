@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MAPQM_Status_Undiscovered>미발견</MAPQM_Status_Undiscovered>
+  <MAPQM_Status_Revealed>공개됨</MAPQM_Status_Revealed>
+  <MAPQM_Status_Ongoing>진행 중</MAPQM_Status_Ongoing>
+  <MAPQM_Status_Success>완료</MAPQM_Status_Success>
+  <MAPQM_Status_Invalid>무효</MAPQM_Status_Invalid>
+
+  <MAPQM_Tip_Undiscovered>퀘스트 장소가 아직 공개되지 않았습니다</MAPQM_Tip_Undiscovered>
+  <MAPQM_Tip_Success>퀘스트 완료</MAPQM_Tip_Success>
+  <MAPQM_Tip_Failed>퀘스트 실패</MAPQM_Tip_Failed>
+  <MAPQM_Tip_Expired>제안 만료</MAPQM_Tip_Expired>
+  <MAPQM_Tip_Invalid>퀘스트 무효화됨</MAPQM_Tip_Invalid>
+  <MAPQM_Tip_Unknown>결과 불명</MAPQM_Tip_Unknown>
+  <MAPQM_Tip_Ongoing>퀘스트 진행 중</MAPQM_Tip_Ongoing>
+  <MAPQM_Tip_Revealed>퀘스트 공개, 수락 가능</MAPQM_Tip_Revealed>
+
+</LanguageData>

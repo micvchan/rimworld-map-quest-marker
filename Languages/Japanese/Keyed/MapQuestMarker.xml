@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+
+  <MAPQM_Status_Undiscovered>未発見</MAPQM_Status_Undiscovered>
+  <MAPQM_Status_Revealed>公開済み</MAPQM_Status_Revealed>
+  <MAPQM_Status_Ongoing>進行中</MAPQM_Status_Ongoing>
+  <MAPQM_Status_Success>完了</MAPQM_Status_Success>
+  <MAPQM_Status_Invalid>無効</MAPQM_Status_Invalid>
+
+  <MAPQM_Tip_Undiscovered>クエストの場所はまだ公開されていません</MAPQM_Tip_Undiscovered>
+  <MAPQM_Tip_Success>クエスト完了</MAPQM_Tip_Success>
+  <MAPQM_Tip_Failed>クエスト失敗</MAPQM_Tip_Failed>
+  <MAPQM_Tip_Expired>依頼期限切れ</MAPQM_Tip_Expired>
+  <MAPQM_Tip_Invalid>クエスト無効</MAPQM_Tip_Invalid>
+  <MAPQM_Tip_Unknown>結果不明</MAPQM_Tip_Unknown>
+  <MAPQM_Tip_Ongoing>クエスト進行中</MAPQM_Tip_Ongoing>
+  <MAPQM_Tip_Revealed>クエスト公開、受注可能</MAPQM_Tip_Revealed>
+
+</LanguageData>

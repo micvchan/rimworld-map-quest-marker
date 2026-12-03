@@ -1,0 +1,86 @@
+name: 报错反馈
+description: 标记或 tooltip 状态错误、不出现，或抛出异常
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        提交前请先查看 [常见问题](https://github.com/micvchan/rimworld-map-quest-marker/blob/main/docs/faq-zh.md)
+        与 [排查指南](https://github.com/micvchan/rimworld-map-quest-marker/blob/main/docs/troubleshooting-zh.md)。
+        不给任务的书、地点尚未揭示的书，按设计不加标记。
+
+  - type: input
+    id: version
+    attributes:
+      label: RimWorld 版本
+      description: 例如 `1.7.5028 rev48`
+      placeholder: 1.7.5028 rev48
+    validations:
+      required: true
+
+  - type: dropdown
+    id: harmony
+    attributes:
+      label: Harmony 是否已启用？
+      options:
+        - 是
+        - 否
+        - 不确定
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: 在哪一处看到的？
+      options:
+        - 交易窗口
+        - 商队 / 运输舱装载列表
+        - 两处都有
+        - 其他位置
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你期望的表现
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际表现
+      description: 显示的标签 / 颜色，或缺失的标记。方便的话附截图。
+    validations:
+      required: true
+
+  - type: textarea
+    id: mods
+    attributes:
+      label: 其他启用的模组
+      description: 相关模组的精简清单。隐去个人路径与存档名。
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: log
+    attributes:
+      label: 相关日志行
+      description: 任何 `[Map Quest Marker]` 警告或异常，不要截断堆栈。
+      render: text
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 issue，没有相同反馈
+          required: true
+        - label: 我已隐去不希望公开的个人路径、存档名与模组清单
+          required: true

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Map Quest Marker</name>
+  <author>micvchan</author>
+  <packageId>micvchan.mapquestmarker</packageId>
+  <modVersion>0.1.0</modVersion>
+  <supportedVersions>
+    <li>1.6</li>
+    <li>1.7</li>
+  </supportedVersions>
+  <modDependencies>
+    <li>
+      <packageId>brrainz.harmony</packageId>
+      <displayName>Harmony</displayName>
+      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
+      <downloadUrl>https://github.com/pardeike/HarmonyRimWorld/releases/latest</downloadUrl>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Ludeon.RimWorld</li>
+  </loadAfter>
+  <description>
+Tags each Odyssey "Map" quest book in trade windows and caravan / transport pod load-out lists by quest status, so you do not have to open each book to check:
+
+- Green "Revealed": location revealed, ready to accept
+- Green "Ongoing": quest in progress
+- Blue "Completed": quest successfully finished
+- Gray "Invalid": failed / expired / invalidated / outcome unknown
+- Books whose quest location has not been revealed are left unmarked
+
+Hover the marker to see the quest name and status. Only books that grant a quest when read are affected; novels, textbooks, blueprints and other books are untouched.
+
+Does not alter save structure or gameplay logic; disabling the mod restores the vanilla display.
+
+---
+
+中文说明：
+在交易窗口与商队 / 运输舱装载列表里，把读完会揭示任务地点的奥德赛地图任务书按任务状态打上标记，免去逐张点开核对：
+
+- 绿「已揭示」：任务地点已揭示，待接取
+- 绿「进行中」：任务正在进行
+- 蓝「已完成」：任务已成功完成
+- 灰「已失效」：任务失败 / 过期 / 作废 / 结果不明
+- 还没揭示出任务的新书不加标记
+
+鼠标悬停在标记上可看到对应任务名与状态。只对读完会给出任务的地图书生效，普通小说、教材、蓝图等书籍不受影响。不改动存档结构与玩法逻辑；停用本模组即恢复原版显示。
+  </description>
+</ModMetaData>

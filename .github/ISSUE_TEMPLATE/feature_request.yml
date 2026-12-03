@@ -1,0 +1,42 @@
+name: Feature request
+description: A marker state, language or behavior this mod should support
+title: "[feat] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The most useful requests describe a *situation you hit* and what you had to
+        do by hand. "Mark X differently" is easier to act on than "make it better".
+
+  - type: textarea
+    id: situation
+    attributes:
+      label: The situation
+      description: What were you doing, and at which step did the mod leave you on your own?
+    validations:
+      required: true
+
+  - type: textarea
+    id: manual
+    attributes:
+      label: What you did by hand instead
+      description: The manual workaround. This is usually the spec for the feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: shape
+    attributes:
+      label: How it should look
+      description: Optional. Expected label, color or tooltip text.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: This is not already covered by an existing status or tooltip
+          required: true
