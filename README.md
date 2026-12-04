@@ -52,10 +52,11 @@ languages can be added by copying that skeleton and translating the entries.
 ## Repository layout
 
 ```
-About/        Mod metadata (About.xml)
-Languages/    Keyed translations, one folder per built-in language
-Source/       Harmony patch source (MapQuestMarker.cs)
-docs/         Bilateral documentation (English + -zh)
+About/           Mod metadata (About.xml)
+LoadFolders.xml  Maps 1.6 / 1.7 builds to their version subfolders
+Languages/       Keyed translations, one folder per built-in language
+Source/          Harmony patch source (MapQuestMarker.cs)
+docs/            Bilateral documentation (English + -zh)
 ```
 
 Compiled DLLs are produced locally or by a release and are not committed to

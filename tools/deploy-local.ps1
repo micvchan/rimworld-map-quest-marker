@@ -15,7 +15,8 @@ param(
     [string]$BuildDll = 'E:\RimWorld\_State\build\out_20261204_014643\Map Quest Marker.dll',
     [string]$TargetModDir = 'E:\RimWorld\1.7\Mods\MICVCHAN_MapQuestMarker',
     [string]$ProjectRoot = 'E:\RimWorld\ModsDev\Map Quest Marker',
-    [string]$McpClient = 'E:\RimWorld\_State\mcp_client.py'
+    [string]$McpClient = 'E:\RimWorld\_State\mcp_client.py',
+    [string]$Version = '1.7'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -33,9 +34,12 @@ if ($proc)
 if (-not (Test-Path $BuildDll)) { throw "Build output not found: $BuildDll" }
 
 # 3. MCP install_dll: back up the old DLL, overwrite, read back loadability.
+#    Multi-version layout: the DLL lands in <TargetModDir>\<Version>\Assemblies,
+#    mapped by LoadFolders.xml; the mod root stays shared About/Languages/Source.
+$versionDir = Join-Path $TargetModDir $Version
 $mcpArgs = @{
     dllPath      = $BuildDll
-    targetModDir = $TargetModDir
+    targetModDir = $versionDir
     renameTo     = 'MapQuestMarker'
     confirm      = $true
 } | ConvertTo-Json -Compress
@@ -48,6 +52,7 @@ Write-Host "[deploy] postInstallMissing=$($resp.data.postInstallMissing)"
 
 # 4. Sync About / Languages static files (wildcard copy to avoid a nested Languages\Languages).
 Copy-Item (Join-Path $ProjectRoot 'About\About.xml') (Join-Path $TargetModDir 'About\About.xml') -Force
+Copy-Item (Join-Path $ProjectRoot 'LoadFolders.xml') (Join-Path $TargetModDir 'LoadFolders.xml') -Force
 $langSrc = Join-Path $ProjectRoot 'Languages'
 $langDst = Join-Path $TargetModDir 'Languages'
 New-Item -ItemType Directory -Path $langDst -Force | Out-Null
@@ -61,16 +66,16 @@ New-Item -ItemType Directory -Path $srcDst -Force | Out-Null
 Copy-Item (Join-Path $srcSrc '*') $srcDst -Recurse -Force
 
 # 5. Hash check: deployed DLL must match the build output.
-$cur = Join-Path $TargetModDir 'Assemblies\MapQuestMarker.dll'
+$cur = Join-Path $TargetModDir "$Version\Assemblies\MapQuestMarker.dll"
 $h1 = (Get-FileHash $BuildDll -Algorithm SHA1).Hash
 $h2 = (Get-FileHash $cur -Algorithm SHA1).Hash
 if ($h1 -ne $h2) { throw "Deployed hash mismatch: output $h1 / deployed $h2" }
 Write-Host "[deploy] Hash matches: $($h2.Substring(0, 12))  $((Get-Item $cur).Length) B"
 
 Write-Host ""
-Write-Host "[deploy] 1.7 deployment complete." -ForegroundColor Green
+Write-Host "[deploy] $Version deployment complete." -ForegroundColor Green
 Write-Host "Workshop publishing (maintainer decides; this script does not upload):"
 Write-Host "  1. In-game: Mods -> select Map Quest Marker -> Advanced... -> Upload to Steam Workshop."
-Write-Host "  2. Published folder carries About/, Assemblies/MapQuestMarker.dll, Languages/ and Source/ (reviewable source)."
+Write-Host "  2. Published folder carries About/, Languages/, Source/, LoadFolders.xml and <Version>/Assemblies/MapQuestMarker.dll."
 Write-Host "  3. Optional: add a 1:1 preview at About/Preview.png."
 Write-Host "  4. packageId: micvchan.mapquestmarker (Harmony Id is the same)."

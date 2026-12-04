@@ -15,7 +15,8 @@
 1. 下载发布压缩包或克隆本仓库。
 2. 把模组文件夹放入 RimWorld 的 `Mods` 目录：
    - Steam：`<Steam>/steamapps/common/RimWorld/Mods/`
-   - 文件夹内须包含 `About/`、`Assemblies/`（编译后的 DLL）与 `Languages/`。
+   - 文件夹内须包含 `About/`、`Languages/` 以及 `1.7/Assemblies/` 这类版本子目录
+     （编译后的 DLL），由 `LoadFolders.xml` 分流。
 3. 启动 RimWorld，在模组菜单启用本模组。
 
 ## 标记出现的位置

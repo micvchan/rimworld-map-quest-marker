@@ -16,8 +16,8 @@ have it.
 1. Download the release archive or clone this repository.
 2. Place the mod folder into your RimWorld `Mods` directory:
    - Steam: `<Steam>/steamapps/common/RimWorld/Mods/`
-   - The folder must contain `About/`, `Assemblies/` (compiled DLL) and
-     `Languages/`.
+   - The folder must contain `About/`, `Languages/` and a version subfolder
+     such as `1.7/Assemblies/` (compiled DLL), mapped by `LoadFolders.xml`.
 3. Launch RimWorld, open the Mods menu and enable the mod.
 
 ## Where the marker appears

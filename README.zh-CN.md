@@ -47,10 +47,11 @@
 ## 仓库结构
 
 ```
-About/        模组元数据（About.xml）
-Languages/    Keyed 翻译，每种内置语言一个目录
-Source/       Harmony 补丁源码（MapQuestMarker.cs）
-docs/         双语文档（英文 + -zh）
+About/           模组元数据（About.xml）
+LoadFolders.xml  将 1.6 / 1.7 版本映射到各自版本子目录
+Languages/       Keyed 翻译，每种内置语言一个目录
+Source/          Harmony 补丁源码（MapQuestMarker.cs）
+docs/            双语文档（英文 + -zh）
 ```
 
 编译后的 DLL 在本地或发布流程中生成，不入库本仓库。
